@@ -27,7 +27,7 @@ You do not need to install .NET, PostgreSQL, or Docker, and you do not need to c
 
 The package contains the Groq API key and Google OAuth credentials. Keep the ZIP private. Google sign-in also requires `http://localhost:5001/signin-google` to be registered as an authorized callback; email and password sign-in work without that callback. Please don't abuse my API keys.
 
-Logins & Accounts
+#### Logins & Accounts
 
 The seeded administrator account is `admin@surveysays.org` with password `xyzzy123`.
 
