@@ -4,7 +4,7 @@
 ### Overview
 This website ecosystem offers users' accounts in asking / answering survey questions for games, contributing to demographic APIs, & feeding fish.
 
-This application was proudly developed with AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services such as Groq to name fish & categorize Survey Answers within the app.
+This application was proudly developed with both manual & AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services such as Groq to name fish & categorize Survey Answers within the app.
 
 ### Install and launch
 IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip.
@@ -17,7 +17,8 @@ IMPORTANT: If you want to inspect the development source code, download the [Sou
 2. In the extracted folder, double-click `Start-SurveySays.command` on Mac or `Start-SurveySays.bat` on Windows.
 3. Wait for the browser to open `http://localhost:5001`. Leave the launcher window open while you use the site; closing it stops the app.
 
-Important Information
+Important Information:
+
 You do not need to install .NET, PostgreSQL, or Docker, and you do not need to configure Groq. The first launch needs internet to download the app-managed PostgreSQL runtime. Groq features also need internet. The database stays on this computer in the user's local application data folder, so app updates do not remove it.
 
 The package contains the Groq API key and Google OAuth credentials. Keep the ZIP private. Google sign-in also requires `http://localhost:5001/signin-google` to be registered as an authorized callback; email and password sign-in work without that callback. Please don't abuse my API keys.
