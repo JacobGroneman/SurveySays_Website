@@ -28,7 +28,7 @@ IMPORTANT: If you want to inspect the development source code, download the [Sou
 
 If you are having issues running it on Mac, please allow the executable to run in Privacy & Security inside the Settings app. There is no naughty code inside this application!
 
-For the Windows version, please wait patiently after clicking the .exe! Its downloading the PostgreSQL database dependencies in the application's folder; the local server will boot & the app's window will appear shortly after.
+For the Windows version, please wait patiently after clicking the .exe! It's downloading the PostgreSQL database dependencies in the application's folder; the local server will boot & the app's window will appear shortly after.
 
 Important Information:
 
