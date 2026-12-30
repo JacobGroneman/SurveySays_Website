@@ -28,12 +28,13 @@ You do not need to install .NET, PostgreSQL, or Docker, and you do not need to c
 The package contains the Groq API key and Google OAuth credentials. Keep the ZIP private. Google sign-in also requires `http://localhost:5001/signin-google` to be registered as an authorized callback; email and password sign-in work without that callback. Please don't abuse my API keys.
 
 Logins & Accounts
-    The seeded administrator account is `admin@surveysays.org` with password `xyzzy123`.
 
-    The seeded User accounts are 1 - 50 & all have this format: uxxxxxxx@gcloud.utah.edu.
-    ex: (u0000001@gcloud.utah.edu for user 1). All passwords are `xyzzy123`.
+The seeded administrator account is `admin@surveysays.org` with password `xyzzy123`.
 
-    Accounts can be created & deleted as needed.
+The seeded User accounts are 1 - 50 & all have this format: uxxxxxxx@gcloud.utah.edu.
+ex: (u0000001@gcloud.utah.edu for user 1). All passwords are `xyzzy123`.
+
+Accounts can be created & deleted as needed.
 
 ### Development Note
 2 developers programmed this application in 1 fall semester using modern website development workflows.
