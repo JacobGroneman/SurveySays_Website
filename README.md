@@ -7,13 +7,13 @@ This website ecosystem offers users' accounts in asking / answering survey quest
 This application was proudly developed with AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services such as Groq to name fish & categorize Survey Answers within the app.
 
 ### Install and launch
-IMPORTANT: If you want to inspect the development source code, download the Source Code under "Releases" on Github.com and extract the .zip.
+IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip.
 
 #### Built Editions
 1. Locate & download the .zip for your computer under "Releases" on Github.com and extract the whole .zip:
-   - [Apple Silicon Mac](standalone/SurveySays-macos-arm64.zip)
-   - [Intel Mac](standalone/SurveySays-macos-x64.zip)
-   - [Windows x64](standalone/SurveySays-windows-x64.zip)
+   - [Apple Silicon Mac](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-macos-arm64.zip)
+   - [Intel Mac](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-macos-x64.zip)
+   - [Windows x64](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-windows-x64.zip)
 2. In the extracted folder, double-click `Start-SurveySays.command` on Mac or `Start-SurveySays.bat` on Windows.
 3. Wait for the browser to open `http://localhost:5001`. Leave the launcher window open while you use the site; closing it stops the app.
 
