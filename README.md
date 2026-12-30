@@ -4,7 +4,9 @@
 ### Overview
 This website ecosystem offers users' accounts in asking / answering survey questions for games, contributing to demographic APIs, & feeding fish.
 
-This application was proudly developed with both manual & AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services such as Groq to name fish & categorize Survey Answers within the app.
+Although the site has been manually deployed on an AWS EC2 Virtual Machine during the Fall 2026 semester, I (Jacob Groneman) converted it to a standalone application utilizing ChatGPT's Codex; converting PostGreSQL & API dependencies to internal services for portfolio showcasing without the need to visit a live site.
+
+This "Survey Says" website was proudly developed with both manual & AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with per-page User Role restrictions, Controller & API endpoints, Database calling & Migrations-based version control, JavaScript functionality, & 3rd-party services (such as Groq) to name fish & categorize survey responses within the app.
 
 ### Install and launch
 IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip.
