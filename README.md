@@ -22,8 +22,13 @@ IMPORTANT: If you want to inspect the development source code, download the [Sou
    - [Apple Silicon Mac](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-macos-arm64.zip)
    - [Intel Mac](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-macos-x64.zip)
    - [Windows x64](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySays-windows-x64.zip)
-2. In the extracted folder, double-click the `SurveySays` Unix Executable File on Mac or `Start-SurveySays.bat` on Windows. If you are having issues running it on Mac, please allow the executable to run in Privacy & Security inside the Settings app. There is no naughty code inside this application!
+2. In the extracted folder, double-click the `SurveySays` Unix Executable File on Mac or `SurveySays.exe` on Windows.
+
 3. Wait for the browser to open `http://localhost:5001`. Leave the launcher window open while you use the site; closing it stops the app.
+
+If you are having issues running it on Mac, please allow the executable to run in Privacy & Security inside the Settings app. There is no naughty code inside this application!
+
+For the Windows version, please wait patiently after clicking the .exe! Its downloading the PostgreSQL database dependencies in the application's folder; the local server will boot & the app's window will appear shortly after.
 
 Important Information:
 
