@@ -10,6 +10,8 @@ This "Survey Says" website was proudly developed with both manual & AI-assisted 
 
 The Aquarium portion of the website was fully implemented utilizing Artificial Intelligence. We purposely designed this feature to fully integrate with the site's other features such as survey questions, where answering a question rewards users with fish & food. Like other site data, the Aquarium's data is stored inside the website's database. Further details regarding the Aquarium are outlined below under the Aquarium section in this README.
 
+The default website has pre-made user accounts & seeded data to demonstrate functionality. Please read the Logins & Accounts section below to access them.
+
 ### Install and launch
 IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip. Building the source code (i.e. with an IDE) will not work, as an external Database & API Credentials are required for functionality. Please download the build editions under "Releases" on Github.com to see the working application.
 
