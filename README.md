@@ -1,8 +1,10 @@
 # Survey Says
-## Ai-assisted-programmed site | authored on December 29th, 2026 🐠
+## Full-Website Application | authored on December 29th, 2026 🐠
 
 ### Overview
 This website ecosystem offers users' accounts in asking / answering survey questions for games, contributing to demographic APIs, & feeding fish.
+
+This website was proudly developed with AI-assisted programming workflows for education & skill-building.
 
 ### Install and launch
 IMPORTANT!
@@ -29,15 +31,15 @@ The package contains the Groq API key and Google OAuth credentials. Keep the ZIP
 Logins & Accounts
     The seeded administrator account is `admin@surveysays.org` with password `xyzzy123`.
 
-    The seeded User accounts are 1 - 50 & all have this format uxxxxxxx@gcloud.utah.edu.
+    The seeded User accounts are 1 - 50 & all have this format: uxxxxxxx@gcloud.utah.edu.
     ex: (u0000001@gcloud.utah.edu for user 1). All passwords are `xyzzy123`.
 
     Accounts can be created & deleted as needed.
 
 #### SurveySays Source Code
-1. Dowload the main repository as a .zip file to your computer & extract it.
+1. Download the main repository as a .zip file to your computer & extract it.
 
-The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authenification & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, Javascript functionality, 3rd-party services, & was co-programmed utilizing Artificial Intelligence. 
+The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services, & was co-programmed utilizing Artificial Intelligence.
 
 ### Development Note
 2 developers programmed this application in 1 fall semester using modern website development workflows.
