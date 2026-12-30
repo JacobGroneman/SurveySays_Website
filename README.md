@@ -9,7 +9,7 @@ Although the site has been manually deployed on an AWS EC2 Virtual Machine durin
 This "Survey Says" website was proudly developed with both manual & AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with per-page User Role restrictions, Controller & API endpoints, Database calling & Migrations-based version control, JavaScript functionality, & 3rd-party services (such as Groq) to name fish & categorize survey responses within the app.
 
 ### Install and launch
-IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip.
+IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip. Building the source code (i.e. with an IDE) will not work, as an external Database & API Credentials are required for functionality. Please download the build editions under "Releases" on Github.com to see the working application.
 
 #### Built Editions
 1. Locate & download the .zip for your computer under "Releases" on Github.com and extract the whole .zip:
