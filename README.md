@@ -12,6 +12,8 @@ The Aquarium portion of the website was fully implemented utilizing Artificial I
 
 The default website has pre-made user accounts & seeded data to demonstrate functionality. Please read the Logins & Accounts section of this README below to access them.
 
+A user's Aquarium takes a little bit to load the first time it's visited. Please be patient while it initializes.
+
 ### Install and launch
 IMPORTANT: If you want to inspect the development source code, download the [Source Code](https://github.com/JacobGroneman/Survey_Says/releases/download/v1.0/SurveySaysSourceProject.zip) under "Releases" on Github.com and extract the .zip. Building the source code (i.e. with an IDE) will not work, as an external Database & API Credentials are required for functionality. Please download the build editions under "Releases" on Github.com to see the working application.
 
