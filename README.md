@@ -4,7 +4,7 @@
 ### Overview
 This website ecosystem offers users' accounts in asking / answering survey questions for games, contributing to demographic APIs, & feeding fish.
 
-Although the site has been manually deployed on an AWS EC2 Virtual Machine during the Fall 2026 semester, I (Jacob Groneman) converted it to a standalone application utilizing ChatGPT's Codex; converting PostGreSQL & API dependencies into internal services as a means of showcasing the website on a local machine without needing to visit a live site.
+Although the site has been manually deployed on an AWS EC2 Virtual Machine during the Fall 2026 semester, I (Jacob Groneman) converted it to a standalone application utilizing ChatGPT's Codex; converting PostGreSQL & API dependencies into internal services as a means of showcasing the website on a local machine without needing to visit a live instance.
 
 This "Survey Says" website was proudly developed with both manual & AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with per-page User Role restrictions, Controller & API endpoints, Database calling & Migrations-based version control, JavaScript functionality, & 3rd-party services (such as Groq) to name fish & categorize survey responses within the app.
 
