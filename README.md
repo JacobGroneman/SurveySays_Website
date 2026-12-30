@@ -4,18 +4,12 @@
 ### Overview
 This website ecosystem offers users' accounts in asking / answering survey questions for games, contributing to demographic APIs, & feeding fish.
 
-This website was proudly developed with AI-assisted programming workflows for education & skill-building.
+This application was proudly developed with AI-assisted programming workflows for education & skill-building. The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services such as Groq to name fish & categorize Survey Answers within the app.
 
 ### Install and launch
-IMPORTANT!
+IMPORTANT: If you want to inspect the development source code, download the Source Code under "Releases" on Github.com and extract the .zip.
 
-"Why isn't it working?". Well:
-
-If you want to use the app, download it under "Releases".
-
-If you want to inspect the development source code, download the SurveySays repository folder.
-
-#### Releases (the built app)
+#### Built Editions
 1. Locate & download the .zip for your computer under "Releases" on Github.com and extract the whole .zip:
    - [Apple Silicon Mac](standalone/SurveySays-macos-arm64.zip)
    - [Intel Mac](standalone/SurveySays-macos-x64.zip)
@@ -35,11 +29,6 @@ Logins & Accounts
     ex: (u0000001@gcloud.utah.edu for user 1). All passwords are `xyzzy123`.
 
     Accounts can be created & deleted as needed.
-
-#### SurveySays Source Code
-1. Download the main repository as a .zip file to your computer & extract it.
-
-The project was developed with ASP.NET Core & features full website development workflows, including Model-View-Controller structuring, User Authentication & Authorization with page walling, Controller & API endpoints, Database calling & Migrations, JavaScript functionality, 3rd-party services, & was co-programmed utilizing Artificial Intelligence.
 
 ### Development Note
 2 developers programmed this application in 1 fall semester using modern website development workflows.
